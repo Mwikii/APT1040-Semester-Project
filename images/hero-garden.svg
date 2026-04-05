@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 640">
+  <rect width="800" height="640" fill="#f6ead0"/>
+  <rect x="70" y="80" width="660" height="480" rx="34" fill="#fffaf2" stroke="#d6c9b0" stroke-width="6"/>
+  <rect x="120" y="130" width="560" height="210" rx="24" fill="#d7e7c4"/>
+  <rect x="150" y="360" width="500" height="120" rx="20" fill="#efe3cb"/>
+  <rect x="220" y="285" width="60" height="150" rx="14" fill="#b5784c"/>
+  <ellipse cx="250" cy="260" rx="80" ry="60" fill="#5d864d"/>
+  <ellipse cx="235" cy="230" rx="45" ry="38" fill="#7ea96c"/>
+  <rect x="515" y="300" width="78" height="140" rx="16" fill="#c38556"/>
+  <ellipse cx="554" cy="260" rx="78" ry="62" fill="#4f7d47"/>
+  <ellipse cx="572" cy="226" rx="42" ry="34" fill="#89b574"/>
+  <rect x="350" y="360" width="135" height="24" rx="12" fill="#476a44"/>
+  <rect x="365" y="384" width="20" height="56" rx="10" fill="#476a44"/>
+  <rect x="450" y="384" width="20" height="56" rx="10" fill="#476a44"/>
+  <rect x="315" y="440" width="210" height="18" rx="9" fill="#415242"/>
+  <circle cx="628" cy="170" r="38" fill="#ffd37b"/>
+  <text x="120" y="530" fill="#2f4a2d" font-family="Arial, sans-serif" font-size="34" font-weight="700">Leaf &amp; Ladder Balcony Studio</text>
+</svg>
